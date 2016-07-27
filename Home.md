@@ -10,6 +10,7 @@ This API uses the following things:
   * `npm install express --save`
 * `npm install body-parser`
 * `npm install hashtable`
+* `npm install randomstring`
 
 
 
