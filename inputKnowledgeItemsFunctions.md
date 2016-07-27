@@ -15,4 +15,5 @@ check_for_accrediation | (data, callback) | Checks accreditation of list of inst
 check_tution | (list, tuition_cost_ceiling, callback) | compares tuition cost of institutions against tuition_cost_ceiling
 
 ## Future
+- [ ] store info into a hash table
 - [ ] insert into LFST
