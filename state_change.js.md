@@ -1,0 +1,18 @@
+## General
+
+Gets the ID's of inputKnowledgeItem, the next learningState, and OutputKnowledgeItem. Puts the IDs into a JavaScript object. Object is then given a key and put into a hashtable.
+
+Working   | Yes |
+--------- | ------
+
+## Functions 
+Function name | elements | function
+------------- | -------- | --------
+print_whole_table | none | iterates through hashtable and prints all elements.
+get_new_state_transition | data, callback (err, key, state_transition_obj) | returns new state_transition
+get_derived_knowledge_ID | data, callback (err, id, category) | returns derived_knowledge_ID
+get_learning_state_ID | category, callback (err, lid) | returns pointer to the next learning state
+get_output_knowledge_item_ID | category, callback (err, oid) | returns output_knowledge_item_ID
+
+## Future
+- [ ] store hashtable somewhere else
