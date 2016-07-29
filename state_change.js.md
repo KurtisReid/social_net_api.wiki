@@ -13,7 +13,7 @@ get_new_state_transition | data, callback (err, key, state_transition_obj) | ret
 get_derived_knowledge_ID | data, callback (err, id, category) | returns derived_knowledge_ID
 get_learning_state_ID | category, callback (err, lid) | returns pointer to the next learning state
 get_output_knowledge_item_ID | category, callback (err, oid) | returns output_knowledge_item_ID
-add_new_state | [learning state object](https://github.com/KurtisReid/social_net_api/wiki/learning-state-object), new_state_transition_key (string), current_state_key (string), learning_states_hash_table ([hashtable](https://www.npmjs.com/package/hashtable#but-isaac-javascript-already-has-hash-tables-theyre-called-objects-dummy)), callback | inserts new learning state into hashtable and makes last learning state point to it
+add_new_state | [learning state object](https://github.com/KurtisReid/social_net_api/wiki/learning-state-object), new_state_transition_key (string), current_state_key (string), [learning_states_hash_table](https://github.com/KurtisReid/social_net_api/wiki/learning-state-hashtable), callback | inserts new learning state into hashtable and makes last learning state point to it
 
 ## Future
 - [ ] store hashtable somewhere else
