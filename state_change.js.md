@@ -8,6 +8,7 @@ Working   | Yes |
 ## Functions 
 Function name | elements | function
 ------------- | -------- | --------
+doc_call | current_state_key, [recommendation_object](https://github.com/KurtisReid/social_net_api/wiki/recommendation-object), callback(error, [learning_states_hash_table](https://github.com/KurtisReid/social_net_api/wiki/learning-state-hashtable)), [learning_states_hash_table](https://github.com/KurtisReid/social_net_api/wiki/learning-state-hashtable)) | calls get_new_state_transition and add_new_state
 print_whole_table | none | iterates through hashtable and prints all elements.
 get_new_state_transition | data, callback (err, key, state_transition_obj) | returns new state_transition
 get_derived_knowledge_ID | data, callback (err, id, category) | returns derived_knowledge_ID
