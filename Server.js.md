@@ -1,0 +1,1 @@
+This is a small api program that returns school data.
