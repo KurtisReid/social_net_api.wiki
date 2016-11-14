@@ -4,7 +4,7 @@ This API uses the following things:
 * express framework
   * `npm install express --save`
 * `npm install body-parser`
-* `npm install hashtable`
+* `npm install hashmap`
 * `npm install randomstring`
 
 ## Files
