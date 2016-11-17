@@ -1,7 +1,7 @@
 ## General
+This file maps the ID's of two KnowledgeItems (OutputKnowledgeItems and inputKnowledgeItems), to create a recomendation object. 
 
-
-Working   | No |
+Working   | ? |
 --------- | ------
 
 ## Functions 
