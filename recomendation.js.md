@@ -1,7 +1,7 @@
 ## General
-This file maps the ID's of two KnowledgeItems (OutputKnowledgeItems and inputKnowledgeItems), to create a recomendation object. 
+This file maps the ID's of two KnowledgeItems (OutputKnowledgeItems and inputKnowledgeItems), to create a [recomendation object](https://github.com/KurtisReid/social_net_api/wiki/recommendation-object). 
 
-Working   | ? |
+Working   | yes |
 --------- | ------
 
 ## Functions 
