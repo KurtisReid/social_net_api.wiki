@@ -2,6 +2,8 @@
 
 Takes a list of courses taken and courses required and compares them, it then calls the rate my professor api and tries to match up the professor.
 
+Please note: when run by itself this file can act as a driver function to test its functions, the driver function does not need to be run for the functions to function correctly.
+
 Working   | Yes |
 --------- | ------
 
