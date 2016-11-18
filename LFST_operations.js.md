@@ -1,5 +1,5 @@
 ## General
-
+These are the proposed functions that will allow operations to be done on the users LFST.
 
 
 Working   | untested |
