@@ -13,10 +13,13 @@ This API uses the following things:
 * [main.js](https://github.com/KurtisReid/social_net_api/wiki/main.js)
 
 ## Files
-* [Server.js](https://github.com/KurtisReid/social_net_api/wiki/Server.js)
 * [inputKnowledgeItemsFunctions](https://github.com/KurtisReid/social_net_api/wiki/inputKnowledgeItemsFunctions)
 * [state_change](https://github.com/KurtisReid/social_net_api/wiki/state_change.js)
 * [learning_states_hashtable.js](https://github.com/KurtisReid/social_net_api/wiki/learning_states_hashtable.js)
+* [mongodb_operations.js](https://github.com/KurtisReid/social_net_api/wiki/mongodb_operations.js)
+* [Rate_my_professor.js](https://github.com/KurtisReid/social_net_api/wiki/Rate_my_professor.js)
+* [LFST_operations.js](https://github.com/KurtisReid/social_net_api/wiki/LFST_operations.js)
+* [location.js](https://github.com/KurtisReid/social_net_api/wiki/location.js)
 * [mongodb_operations.js](https://github.com/KurtisReid/social_net_api/wiki/mongodb_operations.js)
 
 
