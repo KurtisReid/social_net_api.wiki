@@ -6,6 +6,8 @@ This API uses the following things:
 * `npm install body-parser`
 * `npm install hashmap`
 * `npm install randomstring`
+* `npm install rmp-api`
+* [api.data.gov api key](https://api.data.gov/signup/)
 
 ## Drivers
 * [check_goals.js](https://github.com/KurtisReid/social_net_api/wiki/Check_goals.js)
