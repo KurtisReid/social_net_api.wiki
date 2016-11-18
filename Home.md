@@ -30,6 +30,13 @@ This API uses the following things:
 * [learning state object](https://github.com/KurtisReid/social_net_api/wiki/learning-state-object)
 * [learning state hashtable](https://github.com/KurtisReid/social_net_api/wiki/learning-state-hashtable)
 
+## Mock Data Files
+* [CSDegree.json](https://github.com/KurtisReid/social_net_api/wiki/CSDegree.json)
+* [mockLFST.json](https://github.com/KurtisReid/social_net_api/wiki/mockLFST.json)
+* [LFST.json](https://github.com/KurtisReid/social_net_api/wiki/LFST.json)
+* All data in file named `data` is data extracted from Kent State University Flashline xml files
+
+
 
 
 
